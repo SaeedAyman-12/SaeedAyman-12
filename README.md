@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Saeed Ayman</h1><h3 align="center">Smart Systems Student | Embedded Systems Enthusiast</h3>---
 
-<!--
-**saeed124193/saeed124193** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 Smart Systems Student.
+- 💻 Interested in Embedded Systems and C++ Programming.
+- 🤖 Learning Artificial Intelligence.
+- 🚀 Interested in Software Development.
+- 🌱 Always learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Languages and Tools
+
+- C++
+- Python
+- Git & GitHub
+
+🎯 Current Goals
+
+- Improve my C++ skills.
+- Learn Embedded Systems.
+- Build real-world projects.
+- Develop my programming skills.
+
+📫 Contact Me
+
+- GitHub: saeed124193
